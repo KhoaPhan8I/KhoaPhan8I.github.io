@@ -1,0 +1,1054 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cứu Hộ Code &amp; Bán Source Lấy Liền 2 Giờ — Zalo 0369 441 399</title>
+  <meta name="description" content="Cứu hộ code & source code thực tế: fix bug đồ án, cào dữ liệu, tự động hóa Excel/Sheets, bot AI — bàn giao trong 2 giờ. Cọc 50% VietQR VPBank. Đặt hàng 24/7 qua Zalo 0369441399.">
+  <meta name="theme-color" content="#070b14">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#070b14;
+      --bg-2:#0b1220;
+      --card:rgba(17,25,43,.72);
+      --card-2:rgba(22,32,54,.78);
+      --line:rgba(148,163,184,.16);
+      --line-strong:rgba(148,163,184,.28);
+      --text:#e8edf8;
+      --muted:#9aa8bf;
+      --dim:#6f7f99;
+      --sky:#38bdf8;
+      --mint:#2dd4bf;
+      --amber:#fbbf24;
+      --violet:#a78bfa;
+      --danger:#fb7185;
+      --zalo:#0068ff;
+      --radius:18px;
+      --max:1120px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      background:
+        radial-gradient(900px 520px at 12% -8%, rgba(56,189,248,.16), transparent 60%),
+        radial-gradient(820px 480px at 92% 4%, rgba(167,139,250,.14), transparent 60%),
+        radial-gradient(700px 420px at 50% 110%, rgba(45,212,191,.10), transparent 60%),
+        var(--bg);
+      color:var(--text);
+      font-family:'Be Vietnam Pro',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+      line-height:1.55;
+      -webkit-font-smoothing:antialiased;
+      padding-bottom:76px;
+    }
+    a{color:inherit}
+    .wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+    .mono{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Consolas,monospace}
+
+    /* Top bar */
+    .topbar{
+      position:sticky;top:0;z-index:20;
+      backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+      background:rgba(7,11,20,.78);
+      border-bottom:1px solid var(--line);
+    }
+    .topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:60px}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.01em;font-size:15px;white-space:nowrap}
+    .logo{
+      width:30px;height:30px;border-radius:9px;display:grid;place-items:center;
+      background:linear-gradient(135deg,var(--sky),var(--violet));
+      color:#06101f;font-weight:800;font-size:14px;
+      box-shadow:0 6px 20px rgba(56,189,248,.35);
+    }
+    .topnav{display:flex;align-items:center;gap:14px;font-size:13px;font-weight:600;color:var(--muted)}
+    .topnav a{text-decoration:none;white-space:nowrap}
+    .topnav a:hover{color:var(--text)}
+    @media (max-width:720px){.topnav{display:none}}
+    .topbar .cta-mini{
+      display:inline-flex;align-items:center;gap:7px;padding:9px 14px;border-radius:999px;
+      background:var(--zalo);color:#fff;font-weight:700;font-size:13px;white-space:nowrap;
+      text-decoration:none;transition:transform .18s ease, box-shadow .18s ease;
+      box-shadow:0 8px 22px rgba(0,104,255,.32);
+    }
+    .topbar .cta-mini:hover{transform:translateY(-1px);box-shadow:0 12px 28px rgba(0,104,255,.42)}
+
+    /* Hero */
+    .hero{padding:64px 0 40px;position:relative}
+    .pill{
+      display:inline-flex;align-items:center;gap:8px;
+      padding:7px 13px;border-radius:999px;border:1px solid var(--line-strong);
+      background:rgba(56,189,248,.08);color:var(--sky);
+      font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
+    }
+    .dot{width:7px;height:7px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 4px rgba(45,212,191,.16);animation:pulse 2s infinite}
+    @keyframes pulse{0%,100%{opacity:1}50%{opacity:.45}}
+    h1{
+      margin:18px 0 14px;font-size:clamp(32px,6vw,58px);line-height:1.08;letter-spacing:-.03em;font-weight:800;
+    }
+    h1 .grad{background:linear-gradient(100deg,var(--sky),var(--mint) 55%,var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}
+    .lede{max-width:720px;color:var(--muted);font-size:clamp(15px,2.2vw,18px);margin:0 0 26px}
+    .hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:30px}
+    .btn{
+      display:inline-flex;align-items:center;justify-content:center;gap:8px;
+      border:0;cursor:pointer;font:inherit;font-weight:700;font-size:15px;
+      padding:14px 22px;border-radius:14px;text-decoration:none;
+      transition:transform .18s ease, box-shadow .18s ease, background .18s ease, border-color .18s ease;
+    }
+    .btn-primary{
+      background:linear-gradient(135deg,var(--sky),var(--mint));color:#04121e;
+      box-shadow:0 12px 30px rgba(56,189,248,.30);
+    }
+    .btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 36px rgba(45,212,191,.34)}
+    .btn-zalo{
+      background:var(--zalo);color:#fff;box-shadow:0 12px 30px rgba(0,104,255,.32);
+    }
+    .btn-zalo:hover{transform:translateY(-2px);box-shadow:0 16px 36px rgba(0,104,255,.42)}
+    .btn-ghost{
+      background:rgba(148,163,184,.08);color:var(--text);border:1px solid var(--line-strong);
+    }
+    .btn-ghost:hover{transform:translateY(-2px);background:rgba(148,163,184,.14)}
+    .btn[disabled]{opacity:.65;cursor:wait;transform:none}
+    .trust{display:flex;flex-wrap:wrap;gap:10px}
+    .trust span{
+      display:inline-flex;align-items:center;gap:7px;padding:7px 12px;border-radius:999px;
+      border:1px solid var(--line);background:rgba(15,23,42,.55);color:var(--muted);font-size:12.5px;
+    }
+    .trust b{color:var(--text)}
+
+    /* Sections */
+    section{padding:34px 0}
+    .sec-head{margin-bottom:22px}
+    .sec-kicker{color:var(--sky);font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+    .sec-head h2{margin:8px 0 6px;font-size:clamp(24px,3.6vw,34px);letter-spacing:-.02em;line-height:1.15}
+    .sec-head p{margin:0;color:var(--muted);max-width:760px}
+
+    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+    .grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+    @media (max-width:820px){.grid,.grid-3{grid-template-columns:1fr}}
+
+    .card{
+      position:relative;display:flex;flex-direction:column;gap:10px;
+      background:linear-gradient(180deg,var(--card),rgba(11,18,32,.65));
+      border:1px solid var(--line);border-radius:var(--radius);
+      padding:20px;cursor:pointer;
+      transition:transform .2s ease, border-color .2s ease, box-shadow .2s ease, background .2s ease;
+      text-align:left;color:inherit;font:inherit;width:100%;
+    }
+    .card:hover{
+      transform:translateY(-4px);
+      border-color:rgba(56,189,248,.45);
+      box-shadow:0 18px 44px rgba(2,8,20,.55), 0 0 0 1px rgba(56,189,248,.12) inset;
+      background:linear-gradient(180deg,var(--card-2),rgba(11,18,32,.75));
+    }
+    .card:focus-visible{outline:2px solid var(--sky);outline-offset:3px}
+    .card-top{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+    .tag{
+      display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;
+      font-size:11.5px;font-weight:700;letter-spacing:.03em;white-space:nowrap;
+    }
+    .tag-sky{background:rgba(56,189,248,.12);color:var(--sky);border:1px solid rgba(56,189,248,.25)}
+    .tag-mint{background:rgba(45,212,191,.12);color:var(--mint);border:1px solid rgba(45,212,191,.25)}
+    .tag-amber{background:rgba(251,191,36,.12);color:var(--amber);border:1px solid rgba(251,191,36,.25)}
+    .tag-violet{background:rgba(167,139,250,.12);color:var(--violet);border:1px solid rgba(167,139,250,.25)}
+    .card h3{margin:0;font-size:18px;line-height:1.3;letter-spacing:-.01em}
+    .card p{margin:0;color:var(--muted);font-size:14px}
+    .feat{list-style:none;margin:2px 0 0;padding:0;display:flex;flex-direction:column;gap:5px}
+    .feat li{position:relative;padding-left:18px;color:var(--muted);font-size:13.5px}
+    .feat li::before{content:"";position:absolute;left:2px;top:8px;width:6px;height:6px;border-radius:50%;background:var(--mint)}
+    .card-foot{
+      margin-top:auto;padding-top:12px;border-top:1px dashed var(--line);
+      display:flex;align-items:center;justify-content:space-between;gap:10px;
+    }
+    .price{font-size:20px;font-weight:800;letter-spacing:-.02em}
+    .price small{font-size:12px;color:var(--dim);font-weight:600;display:block;letter-spacing:0}
+    .pick{
+      display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;color:var(--sky);
+      white-space:nowrap;
+    }
+    .pick::after{content:"→";transition:transform .18s ease}
+    .card:hover .pick::after{transform:translateX(3px)}
+
+    /* Steps */
+    .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+    @media (max-width:820px){.steps{grid-template-columns:1fr}}
+    .step{
+      background:rgba(15,23,42,.6);border:1px solid var(--line);border-radius:16px;padding:18px;
+    }
+    .step .num{
+      width:30px;height:30px;border-radius:9px;display:grid;place-items:center;font-weight:800;font-size:14px;
+      background:rgba(56,189,248,.12);color:var(--sky);border:1px solid rgba(56,189,248,.25);margin-bottom:10px;
+    }
+    .step h4{margin:0 0 4px;font-size:15px}
+    .step p{margin:0;color:var(--muted);font-size:13.5px}
+
+    /* Modal */
+    .overlay{
+      position:fixed;inset:0;z-index:50;display:none;align-items:flex-end;justify-content:center;
+      background:rgba(3,7,16,.74);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);padding:0;
+    }
+    @media (min-width:640px){.overlay{align-items:center;padding:24px}}
+    .overlay.open{display:flex;animation:fadeIn .18s ease}
+    @keyframes fadeIn{from{opacity:0}to{opacity:1}}
+    .modal{
+      width:100%;max-width:600px;max-height:92dvh;overflow:auto;
+      background:linear-gradient(180deg,#101a2e,#0a1120);
+      border:1px solid var(--line-strong);border-radius:22px 22px 0 0;
+      padding:22px;position:relative;
+      box-shadow:0 30px 80px rgba(0,0,0,.55);
+      animation:slideUp .22s ease;
+    }
+    @media (min-width:640px){.modal{border-radius:22px}}
+    @keyframes slideUp{from{transform:translateY(16px);opacity:.6}to{transform:translateY(0);opacity:1}}
+    .modal-close{
+      position:absolute;top:14px;right:14px;width:34px;height:34px;border-radius:10px;
+      border:1px solid var(--line);background:rgba(148,163,184,.08);color:var(--muted);
+      font-size:18px;line-height:1;cursor:pointer;display:grid;place-items:center;
+    }
+    .modal-close:hover{background:rgba(148,163,184,.16);color:var(--text)}
+    .modal h3{margin:0 34px 4px 0;font-size:20px;letter-spacing:-.01em}
+    .modal .sub{color:var(--muted);font-size:13.5px;margin:0 0 16px}
+    .summary{
+      display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px;
+    }
+    .summary .box{
+      background:rgba(56,189,248,.07);border:1px solid rgba(56,189,248,.2);border-radius:14px;padding:12px;
+    }
+    .summary .box span{display:block;color:var(--muted);font-size:11.5px;text-transform:uppercase;letter-spacing:.08em;margin-bottom:3px}
+    .summary .box strong{font-size:18px;letter-spacing:-.01em}
+    .summary .box.total{background:rgba(251,191,36,.07);border-color:rgba(251,191,36,.25)}
+    .summary .box.total strong{color:var(--amber)}
+    .summary .box.rem strong{color:var(--mint);font-size:15px}
+
+    .fields{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px}
+    @media (max-width:480px){.fields{grid-template-columns:1fr}.summary{grid-template-columns:1fr 1fr}}
+    label{display:block;font-size:12px;font-weight:600;color:var(--muted);margin-bottom:5px}
+    input[type=text],input[type=tel],input[type=email],select,textarea{
+      width:100%;padding:11px 12px;border-radius:12px;border:1px solid var(--line-strong);
+      background:rgba(7,11,20,.65);color:var(--text);font:inherit;font-size:14px;outline:none;
+      transition:border-color .18s ease, box-shadow .18s ease;
+    }
+    textarea{min-height:88px;resize:vertical}
+    input:focus,select:focus,textarea:focus{border-color:var(--sky);box-shadow:0 0 0 3px rgba(56,189,248,.15)}
+
+    .qr-wrap{
+      display:flex;flex-direction:column;align-items:center;gap:10px;
+      background:#f8fafc;border-radius:16px;padding:14px;margin-bottom:12px;
+    }
+    .qr-wrap img{width:min(230px,70vw);height:auto;border-radius:10px;display:block}
+    .qr-wrap .qr-cap{color:#0f172a;font-size:12px;font-weight:700;text-align:center}
+    .qr-wrap .qr-sub{color:#475569;font-size:11.5px;text-align:center;word-break:break-all}
+    .qr-fallback{
+      display:none;color:#0f172a;font-size:12.5px;text-align:center;padding:8px;
+    }
+    .qr-wrap.failed img{display:none}
+    .qr-wrap.failed .qr-fallback{display:block}
+
+    .bank{
+      border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-bottom:12px;
+      background:rgba(7,11,20,.45);
+    }
+    .row{
+      display:flex;align-items:center;justify-content:space-between;gap:10px;
+      padding:10px 12px;border-bottom:1px solid var(--line);
+    }
+    .row:last-child{border-bottom:0}
+    .row .k{color:var(--muted);font-size:12.5px;white-space:nowrap}
+    .row .v{font-weight:700;font-size:13.5px;text-align:right;word-break:break-word}
+    .copy{
+      flex:none;border:1px solid var(--line-strong);background:rgba(148,163,184,.08);color:var(--text);
+      border-radius:9px;padding:6px 10px;font:inherit;font-size:12px;font-weight:700;cursor:pointer;
+      transition:background .15s ease,border-color .15s ease,color .15s ease;
+    }
+    .copy:hover{background:rgba(56,189,248,.14);border-color:rgba(56,189,248,.4);color:var(--sky)}
+    .copy.copied{background:rgba(45,212,191,.16);border-color:rgba(45,212,191,.45);color:var(--mint)}
+    .sla{
+      display:flex;gap:8px;align-items:flex-start;padding:11px 12px;border-radius:12px;
+      background:rgba(45,212,191,.07);border:1px solid rgba(45,212,191,.2);
+      color:var(--muted);font-size:12.5px;margin-bottom:10px;
+    }
+    .sla b{color:var(--text)}
+    .fineprint{color:var(--dim);font-size:11.5px;margin:0;text-align:center}
+    .toast{
+      position:fixed;left:50%;bottom:96px;transform:translate(-50%,16px);z-index:80;
+      background:#0f1c33;border:1px solid rgba(45,212,191,.45);color:var(--mint);
+      padding:10px 16px;border-radius:999px;font-size:13px;font-weight:700;
+      opacity:0;pointer-events:none;transition:opacity .18s ease, transform .18s ease;
+      box-shadow:0 12px 30px rgba(0,0,0,.45);max-width:92vw;text-align:center;
+    }
+    .toast.show{opacity:1;transform:translate(-50%,0)}
+
+    .note{
+      margin-top:14px;color:var(--dim);font-size:12.5px;
+    }
+
+    /* Zalo action bar in modal */
+    .zalo-row{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 12px}
+    .zalo-row .btn{flex:1 1 200px;padding:12px 16px;font-size:14px;border-radius:12px}
+    .order-box{
+      border:1px solid var(--line);border-radius:16px;padding:16px;background:rgba(15,23,42,.55);margin-bottom:14px;
+    }
+    .order-box h4{margin:0 0 4px;font-size:15px}
+    .order-box .hint{margin:0 0 12px;color:var(--muted);font-size:12.5px}
+    .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:10px}
+    @media (max-width:520px){.form-grid{grid-template-columns:1fr}}
+    .form-grid .full{grid-column:1 / -1}
+    .hp{position:absolute!important;left:-9999px!important;width:1px!important;height:1px!important;overflow:hidden!important}
+    .form-msg{margin:10px 0 0;font-size:13px;color:var(--muted);min-height:18px}
+    .form-msg.ok{color:var(--mint);font-weight:700}
+    .form-msg.err{color:var(--danger);font-weight:700}
+    .order-ok{display:none;border:1px solid rgba(45,212,191,.35);background:rgba(45,212,191,.08);border-radius:14px;padding:14px;margin-top:12px}
+    .order-ok.show{display:block}
+    .order-ok p{margin:0 0 10px;font-size:13.5px;color:var(--text)}
+    .order-ok .btn{width:100%}
+
+    /* Proof / trust */
+    .proof{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+    @media (max-width:820px){.proof{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media (max-width:480px){.proof{grid-template-columns:1fr}}
+    .proof a{
+      display:flex;flex-direction:column;gap:4px;text-decoration:none;
+      background:rgba(15,23,42,.6);border:1px solid var(--line);border-radius:14px;padding:14px;
+      transition:transform .18s ease,border-color .18s ease;
+    }
+    .proof a:hover{transform:translateY(-2px);border-color:rgba(56,189,248,.45)}
+    .proof b{font-size:13.5px}
+    .proof span{color:var(--muted);font-size:12.5px}
+    .proof .ext{color:var(--sky);font-size:12px;font-weight:700}
+
+    /* Sticky mobile Zalo bar */
+    .zalo-bar{
+      position:fixed;left:0;right:0;bottom:0;z-index:45;
+      display:flex;gap:8px;align-items:center;justify-content:center;
+      padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));
+      background:rgba(7,11,20,.92);border-top:1px solid var(--line-strong);
+      backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+    }
+    .zalo-bar a{
+      flex:1 1 0;max-width:360px;display:inline-flex;align-items:center;justify-content:center;gap:8px;
+      padding:12px 14px;border-radius:12px;font-weight:800;font-size:14px;text-decoration:none;
+      transition:transform .18s ease;
+    }
+    .zalo-bar a:active{transform:scale(.98)}
+    .zalo-bar .zb-zalo{background:var(--zalo);color:#fff;box-shadow:0 8px 22px rgba(0,104,255,.35)}
+    .zalo-bar .zb-order{background:linear-gradient(135deg,var(--sky),var(--mint));color:#04121e}
+    @media (min-width:900px){
+      .zalo-bar{left:auto;right:20px;bottom:20px;border:1px solid var(--line-strong);border-radius:16px;padding:8px;background:rgba(7,11,20,.9);box-shadow:0 16px 40px rgba(0,0,0,.5)}
+      .zalo-bar a{flex:none;padding:11px 18px}
+    }
+
+    footer{border-top:1px solid var(--line);margin-top:26px;padding:26px 0 40px;color:var(--dim);font-size:12.5px}
+    footer .wrap{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center}
+    footer .flinks{display:flex;flex-wrap:wrap;gap:14px}
+    footer a{color:var(--muted);text-decoration:none}
+    footer a:hover{color:var(--text)}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <div class="brand"><span class="logo">FH</span> Fast-Cash Rescue</div>
+      <nav class="topnav" aria-label="Điều hướng nhanh">
+        <a href="#packages">Gói source</a>
+        <a href="#services">Thuê gấp 2h</a>
+        <a href="#order">Đặt hàng</a>
+        <a href="#proof">Uy tín</a>
+        <a href="hire.html">English</a>
+      </nav>
+      <a class="cta-mini" href="https://zalo.me/0369441399" target="_blank" rel="noopener">💬 Chat Zalo ngay</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <span class="pill"><span class="dot"></span> Bàn giao source trong 2 giờ · Cọc 50% qua VietQR</span>
+      <h1>Cứu Hộ Code &amp; Bán Source <span class="grad">Lấy Liền 2 Giờ</span></h1>
+      <p class="lede">
+        4 source code thực tế chạy được ngay + 3 dịch vụ cứu hộ gấp cho mùa đồ án &amp; chốt sổ cuối năm.
+        Chọn gói → quét VietQR cọc 50% → bàn giao trong 2 giờ → nghiệm thu trả nốt 50%. Cần hỏi gấp? Nhắn Zalo <b>0369 441 399</b> có người trực 24/7.
+      </p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#packages">Chọn source có sẵn</a>
+        <a class="btn btn-ghost" href="#services">Thuê làm gấp 2 giờ</a>
+        <a class="btn btn-zalo" href="https://zalo.me/0369441399" target="_blank" rel="noopener">💬 Chat Zalo ngay</a>
+        <a class="btn btn-ghost" href="#order">📝 Gửi yêu cầu 2 giờ</a>
+      </div>
+      <div class="trust">
+        <span>⚡ <b>2 giờ</b> bàn giao</span>
+        <span>🔒 Cọc <b>50%</b> — nghiệm thu mới trả nốt</span>
+        <span>🏦 VPBank <b>10902967868</b></span>
+        <span>🧾 Source + hướng dẫn chạy</span>
+        <span>💬 Zalo <b>0369 441 399</b> · trực 24/7</span>
+      </div>
+    </section>
+
+    <section id="packages" class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">01 · Source code sẵn giao</div>
+        <h2>4 gói source thực tế — chọn là giao</h2>
+        <p>Mỗi gói là source hoàn chỉnh kèm hướng dẫn chạy. Bấm vào gói để xem số tiền cọc 50% và mã VietQR thanh toán ngay.</p>
+      </div>
+      <div class="grid" id="packageGrid">
+        <button class="card" type="button" data-kind="package" data-code="P1" data-title="Phần mềm Quản lý Phòng trọ &amp; Điện nước" data-price="499000">
+          <div class="card-top">
+            <h3>Phần mềm Quản lý Phòng trọ &amp; Điện nước</h3>
+            <span class="tag tag-sky">Web App</span>
+          </div>
+          <p>Quản lý phòng, hợp đồng, thu chi và tính tiền điện nước theo chỉ số từng kỳ.</p>
+          <ul class="feat">
+            <li>Danh sách phòng &amp; hợp đồng thuê</li>
+            <li>Tính điện nước tự động theo kỳ</li>
+            <li>Báo cáo doanh thu &amp; công nợ</li>
+          </ul>
+          <div class="card-foot">
+            <div class="price">499.000đ <small>Cọc 50%: 249.500đ</small></div>
+            <span class="pick">Nhận source</span>
+          </div>
+        </button>
+
+        <button class="card" type="button" data-kind="package" data-code="P2" data-title="Chợ khóa học / kỹ năng Learn Online" data-price="599000">
+          <div class="card-top">
+            <h3>Chợ khóa học / kỹ năng Learn Online</h3>
+            <span class="tag tag-mint">Marketplace</span>
+          </div>
+          <p>Website chợ khóa học: landing, danh mục khóa, thanh toán và quản lý học viên.</p>
+          <ul class="feat">
+            <li>Danh mục khóa học &amp; chi tiết khóa</li>
+            <li>Luồng ghi danh + quản lý học viên</li>
+            <li>Bảng điều khiển doanh thu cho chủ shop</li>
+          </ul>
+          <div class="card-foot">
+            <div class="price">599.000đ <small>Cọc 50%: 299.500đ</small></div>
+            <span class="pick">Nhận source</span>
+          </div>
+        </button>
+
+        <button class="card" type="button" data-kind="package" data-code="P3" data-title="Hệ thống AI Tự động Tạo Video Ngắn TikTok/Reels" data-price="799000">
+          <div class="card-top">
+            <h3>Hệ thống AI Tự động Tạo Video Ngắn TikTok/Reels</h3>
+            <span class="tag tag-violet">AI Pipeline</span>
+          </div>
+          <p>Pipeline biến ý tưởng/script thành video dọc cho TikTok &amp; Reels, có thể chạy hàng loạt.</p>
+          <ul class="feat">
+            <li>Kịch bản → voice → caption → render dọc</li>
+            <li>Hàng đợi job, xuất nhiều video một lượt</li>
+            <li>Bộ khung tùy biến giọng &amp; mẫu chữ</li>
+          </ul>
+          <div class="card-foot">
+            <div class="price">799.000đ <small>Cọc 50%: 399.500đ</small></div>
+            <span class="pick">Nhận source</span>
+          </div>
+        </button>
+
+        <button class="card" type="button" data-kind="package" data-code="P4" data-title="Trợ lý AI Săn Học bổng &amp; Sửa SOP Du học" data-price="399000">
+          <div class="card-top">
+            <h3>Trợ lý AI Săn Học bổng &amp; Sửa SOP Du học</h3>
+            <span class="tag tag-amber">AI Assistant</span>
+          </div>
+          <p>Trợ lý gom thông tin học bổng, checklist hồ sơ và gợi ý chỉnh SOP du học.</p>
+          <ul class="feat">
+            <li>Form khai hồ sơ &amp; checklist học bổng</li>
+            <li>Gợi ý sửa SOP theo từng mục</li>
+            <li>Xuất bản nháp &amp; theo dõi deadline</li>
+          </ul>
+          <div class="card-foot">
+            <div class="price">399.000đ <small>Cọc 50%: 199.500đ</small></div>
+            <span class="pick">Nhận source</span>
+          </div>
+        </button>
+      </div>
+      <p class="note">Bấm bất kỳ gói nào để mở bảng cọc 50% kèm VietQR chuyển khoản đúng số tiền.</p>
+    </section>
+
+    <section id="services" class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">02 · Nhận làm gấp trong 2 giờ</div>
+        <h2>3 dịch vụ cứu hộ urgent — nhận việc là bắt tay ngay</h2>
+        <p>Mô tả lỗi/việc cần làm, cọc 50%, nhận bàn giao trong 2 giờ. Nghiệm thu ổn mới thanh toán phần còn lại.</p>
+      </div>
+      <div class="grid grid-3" id="serviceGrid">
+        <button class="card" type="button" data-kind="service" data-code="S1" data-title="Fix bug / Hoàn thiện đồ án CNTT cuối kỳ" data-price="300000" data-unit="từ">
+          <div class="card-top">
+            <h3>Fix bug / Hoàn thiện đồ án CNTT cuối kỳ</h3>
+            <span class="tag tag-sky">2h sprint</span>
+          </div>
+          <p>Python, React, Next.js, FastAPI, SQL — sửa lỗi chặn deadline, bổ sung phần còn thiếu, chạy được ngay.</p>
+          <div class="card-foot">
+            <div class="price">Từ 300.000đ <small>Cọc 50%: 150.000đ</small></div>
+            <span class="pick">Thuê gấp</span>
+          </div>
+        </button>
+
+        <button class="card" type="button" data-kind="service" data-code="S2" data-title="Cào dữ liệu Web/Google Maps &amp; Tự động hóa báo cáo Excel/Sheets cuối năm" data-price="300000" data-unit="từ">
+          <div class="card-top">
+            <h3>Cào dữ liệu Web/Google Maps &amp; Tự động hóa báo cáo Excel/Sheets</h3>
+            <span class="tag tag-mint">2h sprint</span>
+          </div>
+          <p>Thu thập dữ liệu sạch ra Excel/CSV, gộp &amp; làm sạch bảng tính, tự động hóa báo cáo chốt sổ cuối năm.</p>
+          <div class="card-foot">
+            <div class="price">Từ 300.000đ <small>Cọc 50%: 150.000đ</small></div>
+            <span class="pick">Thuê gấp</span>
+          </div>
+        </button>
+
+        <button class="card" type="button" data-kind="service" data-code="S3" data-title="Làm Landing Page Tết / Bot AI trực page &amp; Telegram lấy liền" data-price="499000" data-unit="từ">
+          <div class="card-top">
+            <h3>Làm Landing Page Tết / Bot AI trực page &amp; Telegram lấy liền</h3>
+            <span class="tag tag-amber">2h sprint</span>
+          </div>
+          <p>Landing Page bán Tết gọn nhẹ mobile-first hoặc bot AI trả lời khách, chốt đơn trên page &amp; Telegram.</p>
+          <div class="card-foot">
+            <div class="price">Từ 499.000đ <small>Cọc 50%: 249.500đ</small></div>
+            <span class="pick">Thuê gấp</span>
+          </div>
+        </button>
+      </div>
+      <p class="note">Giá ghi "từ" tùy độ phức tạp; mình chốt phạm vi + giá cố định trước khi bạn cọc.</p>
+    </section>
+
+    <section class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">03 · Quy trình 3 bước</div>
+        <h2>Minh bạch từ cọc đến nghiệm thu</h2>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="num">1</div>
+          <h4>Cọc 50%</h4>
+          <p>Chọn gói hoặc báo phạm vi việc. Quét VietQR chuyển đúng số tiền cọc vào VPBank <b>10902967868</b>, ghi rõ mã chuyển khoản.</p>
+        </div>
+        <div class="step">
+          <div class="num">2</div>
+          <h4>Bàn giao trong 2 giờ</h4>
+          <p>Mình bắt tay làm ngay sau khi nhận cọc và giao source + hướng dẫn chạy/demo trong 2 giờ.</p>
+        </div>
+        <div class="step">
+          <div class="num">3</div>
+          <h4>Nghiệm thu, trả 50% còn lại</h4>
+          <p>Bạn chạy thử, nghiệm thu xong mới thanh toán 50% còn lại. Không đúng yêu cầu đã chốt → sửa đến khi đạt.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="order" class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">04 · Đặt hàng trực tuyến 24/7</div>
+        <h2>Gửi yêu cầu 2 giờ — mình nhận thông báo ngay</h2>
+        <p>Điền form bên dưới (hoặc bấm gói ở trên rồi gửi trong bảng cọc). Yêu cầu được gửi thẳng tới hộp thư vận hành; sau khi gửi bạn có thể mở Zalo soạn sẵn để gửi kèm biên lai.</p>
+      </div>
+      <div class="order-box">
+        <h4>Form đặt hàng / gửi yêu cầu 2 giờ</h4>
+        <p class="hint">Không cần tạo tài khoản. Có gói sẵn hay việc gấp đều điền chung form này.</p>
+        <form class="order-form" id="orderFormMain" novalidate>
+          <input type="hidden" name="access_key" value="e1a1fbe2-ea42-43e9-8bd6-f8791fffd50b">
+          <input type="hidden" name="from_name" value="KhoaPhan FastCash Store">
+          <input type="hidden" name="subject" id="mainSubject" value="[DON-CODE-MOI] Chưa chọn gói">
+          <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" placeholder="Để trống">
+          <div class="form-grid">
+            <div>
+              <label for="m_hoten">Họ tên *</label>
+              <input id="m_hoten" name="ho_ten" type="text" required autocomplete="name" placeholder="VD: Nguyễn Văn A">
+            </div>
+            <div>
+              <label for="m_sdt">Số điện thoại / Zalo *</label>
+              <input id="m_sdt" name="so_dien_thoai" type="tel" inputmode="tel" required autocomplete="tel" placeholder="VD: 0912345678">
+            </div>
+            <div class="full">
+              <label for="m_goi">Gói dịch vụ / source cần đặt *</label>
+              <select id="m_goi" name="goi_dich_vu" required>
+                <option value="">— Chọn gói hoặc dịch vụ —</option>
+                <option value="P1 — Phần mềm Quản lý Phòng trọ &amp; Điện nước (499.000đ)">P1 · Phần mềm Quản lý Phòng trọ &amp; Điện nước — 499.000đ</option>
+                <option value="P2 — Chợ khóa học / kỹ năng Learn Online (599.000đ)">P2 · Chợ khóa học / kỹ năng Learn Online — 599.000đ</option>
+                <option value="P3 — Hệ thống AI Tự động Tạo Video Ngắn TikTok/Reels (799.000đ)">P3 · AI Tự động Tạo Video Ngắn TikTok/Reels — 799.000đ</option>
+                <option value="P4 — Trợ lý AI Săn Học bổng &amp; Sửa SOP Du học (399.000đ)">P4 · Trợ lý AI Săn Học bổng &amp; Sửa SOP Du học — 399.000đ</option>
+                <option value="S1 — Fix bug / Hoàn thiện đồ án CNTT cuối kỳ (từ 300.000đ)">S1 · Fix bug / Hoàn thiện đồ án CNTT cuối kỳ — từ 300.000đ</option>
+                <option value="S2 — Cào dữ liệu Web/Google Maps &amp; Tự động hóa báo cáo Excel/Sheets (từ 300.000đ)">S2 · Cào dữ liệu Web/Google Maps &amp; Excel/Sheets — từ 300.000đ</option>
+                <option value="S3 — Landing Page Tết / Bot AI trực page &amp; Telegram (từ 499.000đ)">S3 · Landing Page Tết / Bot AI trực page &amp; Telegram — từ 499.000đ</option>
+                <option value="Khác — cần báo giá riêng">Khác · Cần báo giá riêng</option>
+              </select>
+            </div>
+            <div class="full">
+              <label for="m_mota">Mô tả yêu cầu (càng rõ càng nhanh) *</label>
+              <textarea id="m_mota" name="mo_ta_yeu_cau" required placeholder="VD: Cần gộp 12 file Excel báo cáo năm, làm sạch trùng, xuất 1 file tổng + sheet tóm tắt. Deadline hôm nay."></textarea>
+            </div>
+            <div class="full">
+              <label for="m_coc">Bạn đã chuyển cọc chưa?</label>
+              <select id="m_coc" name="da_chuyen_coc">
+                <option value="Chưa chuyển cọc — cần mình gửi thông tin VietQR">Chưa chuyển cọc — cần mình gửi thông tin VietQR</option>
+                <option value="Đã chuyển cọc 50% — sẽ gửi biên lai qua Zalo 0369441399">Đã chuyển cọc 50% — sẽ gửi biên lai qua Zalo 0369441399</option>
+                <option value="Đang chuyển khoản ngay">Đang chuyển khoản ngay</option>
+              </select>
+            </div>
+          </div>
+          <button class="btn btn-primary" type="submit" style="width:100%">🚀 Gửi yêu cầu — nhận liên hệ trong 5 phút</button>
+          <p class="form-msg" role="status" aria-live="polite"></p>
+          <div class="order-ok" role="status">
+            <p>✅ Đã nhận yêu cầu của bạn! Mình sẽ liên hệ Zalo/SĐT trong ít phút. Bấm nút dưới để mở Zalo và gửi kèm mã đơn / biên lai cọc.</p>
+            <a class="btn btn-zalo" href="https://zalo.me/0369441399" target="_blank" rel="noopener">💬 Mở Zalo 0369 441 399 ngay</a>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section id="proof" class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">05 · Bằng chứng thực tế</div>
+        <h2>Code mình mở công khai — xem trước khi thuê</h2>
+        <p>Sản phẩm thật đã đăng công khai trên GitHub. Bạn kiểm tra tận mắt trước khi cọc, không cần tin suông.</p>
+      </div>
+      <div class="proof">
+        <a href="https://github.com/KhoaPhan8I/learn-online" target="_blank" rel="noopener">
+          <b>learn-online</b>
+          <span>Nền tảng học online / chợ khóa học.</span>
+          <span class="ext">GitHub repo →</span>
+        </a>
+        <a href="https://github.com/KhoaPhan8I/socialmediabot" target="_blank" rel="noopener">
+          <b>socialmediabot</b>
+          <span>Bot AI &amp; tự động hóa mạng xã hội.</span>
+          <span class="ext">GitHub repo →</span>
+        </a>
+        <a href="https://github.com/KhoaPhan8I/du-hoc-research-skill" target="_blank" rel="noopener">
+          <b>du-hoc-research-skill</b>
+          <span>Skill nghiên cứu săn học bổng / du học.</span>
+          <span class="ext">GitHub repo →</span>
+        </a>
+        <a href="https://discord.gg/eXKV6cHhcK" target="_blank" rel="noopener">
+          <b>Discord cộng đồng</b>
+          <span>Hỏi đáp trực tiếp, xem demo &amp; feedback khách.</span>
+          <span class="ext">Tham gia Discord →</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>Fast-Cash Rescue · Cứu hộ code &amp; bán source lấy liền 2 giờ · Zalo 0369 441 399</span>
+      <span class="flinks">
+        <a href="https://zalo.me/0369441399" target="_blank" rel="noopener">Zalo 0369441399</a>
+        <a href="https://github.com/KhoaPhan8I" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://discord.gg/eXKV6cHhcK" target="_blank" rel="noopener">Discord</a>
+        <a href="hire.html">English Hire</a>
+        <a href="https://github.com/KhoaPhan8I">VPBank · STK 10902967868 · VietQR động</a>
+      </span>
+    </div>
+  </footer>
+
+  <div class="zalo-bar" role="region" aria-label="Liên hệ nhanh">
+    <a class="zb-zalo" href="https://zalo.me/0369441399" target="_blank" rel="noopener">💬 Chat Zalo ngay · 0369 441 399</a>
+    <a class="zb-order" href="#order">📝 Đặt hàng 2 giờ</a>
+  </div>
+
+  <div class="overlay" id="overlay" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" type="button" id="modalClose" aria-label="Đóng">✕</button>
+      <h3 id="modalTitle">Đặt cọc 50%</h3>
+      <p class="sub" id="modalSub">Quét VietQR hoặc chuyển khoản đúng số tiền dưới đây.</p>
+
+      <div class="summary">
+        <div class="box">
+          <span>Giá gói</span>
+          <strong id="sumTotal">—</strong>
+        </div>
+        <div class="box total">
+          <span>Cọc 50% ngay</span>
+          <strong id="sumDeposit">—</strong>
+        </div>
+        <div class="box" style="grid-column:1 / -1;display:flex;justify-content:space-between;align-items:center;gap:10px">
+          <div><span>Nghiệm thu trả nốt</span><strong class="rem" id="sumRemain">—</strong></div>
+          <span class="tag tag-mint">2 giờ bàn giao</span>
+        </div>
+      </div>
+
+      <div class="fields">
+        <div>
+          <label for="phoneInput">SĐT / Zalo (tùy chọn)</label>
+          <input id="phoneInput" type="tel" inputmode="tel" placeholder="VD: 0912345678" autocomplete="tel">
+        </div>
+        <div>
+          <label for="noteInput">Mã đơn / ghi chú (tùy chọn)</label>
+          <input id="noteInput" type="text" placeholder="VD: logo quán cà phê" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="qr-wrap" id="qrWrap">
+        <img id="qrImg" alt="VietQR chuyển khoản cọc 50%" width="230" height="230">
+        <div class="qr-cap">Quét mã để chuyển đúng số tiền cọc</div>
+        <div class="qr-sub mono" id="qrUrlText"></div>
+        <div class="qr-fallback">Không tải được ảnh VietQR. Vui lòng chuyển khoản thủ công theo thông tin bên dưới.</div>
+      </div>
+
+      <div class="bank">
+        <div class="row">
+          <span class="k">Ngân hàng</span>
+          <span class="v">VPBank</span>
+        </div>
+        <div class="row">
+          <span class="k">Số tài khoản</span>
+          <span class="v mono" id="bankAcc">10902967868</span>
+          <button class="copy" type="button" data-copy="10902967868">Copy</button>
+        </div>
+        <div class="row">
+          <span class="k">Số tiền cọc</span>
+          <span class="v mono" id="bankAmount">—</span>
+          <button class="copy" type="button" id="copyAmount">Copy</button>
+        </div>
+        <div class="row">
+          <span class="k">Nội dung CK</span>
+          <span class="v mono" id="bankNote">—</span>
+          <button class="copy" type="button" id="copyNote">Copy</button>
+        </div>
+      </div>
+
+      <div class="zalo-row">
+        <button class="btn btn-zalo" type="button" id="copyOrderBtn">📋 Copy tóm tắt đơn &amp; chat Zalo</button>
+        <a class="btn btn-ghost" href="https://zalo.me/0369441399" target="_blank" rel="noopener" id="openZaloBtn">💬 Chat Zalo ngay</a>
+      </div>
+
+      <div class="sla">
+        <span>🔁</span>
+        <div><b>Cọc 50%</b> → Bắt tay làm / bàn giao source trong <b>2 giờ</b> → Nghiệm thu thanh toán <b>50% còn lại</b>.</div>
+      </div>
+      <p class="fineprint">Ghi đúng nội dung chuyển khoản để mình đối soát và bắt tay làm ngay. Ví dụ: <span class="mono" id="slaNote">COC P1</span></p>
+
+      <div class="order-box" style="margin:16px 0 0">
+        <h4>Hoặc gửi yêu cầu 2 giờ ngay tại đây</h4>
+        <p class="hint">Chọn gói ở trên, điền thông tin và gửi — mình nhận thông báo ngay.</p>
+        <form class="order-form" id="orderFormModal" novalidate>
+          <input type="hidden" name="access_key" value="e1a1fbe2-ea42-43e9-8bd6-f8791fffd50b">
+          <input type="hidden" name="from_name" value="KhoaPhan FastCash Store">
+          <input type="hidden" name="subject" id="modalSubject" value="[DON-CODE-MOI] Chưa chọn gói">
+          <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" placeholder="Để trống">
+          <div class="form-grid">
+            <div>
+              <label for="f_hoten">Họ tên *</label>
+              <input id="f_hoten" name="ho_ten" type="text" required autocomplete="name" placeholder="VD: Nguyễn Văn A">
+            </div>
+            <div>
+              <label for="f_sdt">Số điện thoại / Zalo *</label>
+              <input id="f_sdt" name="so_dien_thoai" type="tel" inputmode="tel" required autocomplete="tel" placeholder="VD: 0912345678">
+            </div>
+            <div class="full">
+              <label for="f_goi">Gói / dịch vụ cần đặt *</label>
+              <select id="f_goi" name="goi_dich_vu" required>
+                <option value="">— Chọn gói hoặc dịch vụ —</option>
+                <option value="P1 — Phần mềm Quản lý Phòng trọ &amp; Điện nước (499.000đ)">P1 · Phần mềm Quản lý Phòng trọ &amp; Điện nước — 499.000đ</option>
+                <option value="P2 — Chợ khóa học / kỹ năng Learn Online (599.000đ)">P2 · Chợ khóa học / kỹ năng Learn Online — 599.000đ</option>
+                <option value="P3 — Hệ thống AI Tự động Tạo Video Ngắn TikTok/Reels (799.000đ)">P3 · Hệ thống AI Tự động Tạo Video Ngắn TikTok/Reels — 799.000đ</option>
+                <option value="P4 — Trợ lý AI Săn Học bổng &amp; Sửa SOP Du học (399.000đ)">P4 · Trợ lý AI Săn Học bổng &amp; Sửa SOP Du học — 399.000đ</option>
+                <option value="S1 — Fix bug / Hoàn thiện đồ án CNTT cuối kỳ (từ 300.000đ)">S1 · Fix bug / Hoàn thiện đồ án CNTT cuối kỳ — từ 300.000đ</option>
+                <option value="S2 — Cào dữ liệu Web/Google Maps &amp; Tự động hóa báo cáo Excel/Sheets (từ 300.000đ)">S2 · Cào dữ liệu Web/Google Maps &amp; Tự động hóa báo cáo Excel/Sheets — từ 300.000đ</option>
+                <option value="S3 — Landing Page Tết / Bot AI trực page &amp; Telegram (từ 499.000đ)">S3 · Landing Page Tết / Bot AI trực page &amp; Telegram — từ 499.000đ</option>
+                <option value="Khác — cần báo giá riêng">Khác · Cần báo giá riêng</option>
+              </select>
+            </div>
+            <div class="full">
+              <label for="f_mota">Mô tả yêu cầu *</label>
+              <textarea id="f_mota" name="mo_ta_yeu_cau" required placeholder="Mô tả ngắn việc cần làm / lỗi cần fix / deadline."></textarea>
+            </div>
+            <div class="full">
+              <label for="f_coc">Bạn đã chuyển cọc chưa?</label>
+              <select id="f_coc" name="da_chuyen_coc">
+                <option value="Chưa chuyển cọc — cần mình gửi thông tin VietQR">Chưa chuyển cọc — cần mình gửi thông tin VietQR</option>
+                <option value="Đã chuyển cọc 50% — sẽ gửi biên lai qua Zalo 0369441399">Đã chuyển cọc 50% — sẽ gửi biên lai qua Zalo 0369441399</option>
+                <option value="Đang chuyển khoản ngay">Đang chuyển khoản ngay</option>
+              </select>
+            </div>
+          </div>
+          <button class="btn btn-primary" type="submit" style="width:100%">🚀 Gửi yêu cầu 2 giờ</button>
+          <p class="form-msg" role="status" aria-live="polite"></p>
+          <div class="order-ok" role="status">
+            <p>✅ Đã nhận yêu cầu của bạn! Bấm nút dưới để mở Zalo và gửi kèm mã đơn / biên lai cọc.</p>
+            <a class="btn btn-zalo" href="https://zalo.me/0369441399" target="_blank" rel="noopener">💬 Mở Zalo 0369 441 399 ngay</a>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      var BANK_CODE = 'VPB';
+      var BANK_ACCOUNT = '10902967868';
+      var VIETQR_BASE = 'https://img.vietqr.io/image/' + BANK_CODE + '-' + BANK_ACCOUNT + '-compact2.png';
+      var ZALO_URL = 'https://zalo.me/0369441399';
+      var WEB3FORMS_URL = 'https://api.web3forms.com/submit';
+      var WEB3FORMS_KEY = 'e1a1fbe2-ea42-43e9-8bd6-f8791fffd50b';
+      var vnd = new Intl.NumberFormat('vi-VN');
+
+      var overlay = document.getElementById('overlay');
+      var modalClose = document.getElementById('modalClose');
+      var modalTitle = document.getElementById('modalTitle');
+      var modalSub = document.getElementById('modalSub');
+      var sumTotal = document.getElementById('sumTotal');
+      var sumDeposit = document.getElementById('sumDeposit');
+      var sumRemain = document.getElementById('sumRemain');
+      var phoneInput = document.getElementById('phoneInput');
+      var noteInput = document.getElementById('noteInput');
+      var qrWrap = document.getElementById('qrWrap');
+      var qrImg = document.getElementById('qrImg');
+      var qrUrlText = document.getElementById('qrUrlText');
+      var bankAmount = document.getElementById('bankAmount');
+      var bankNote = document.getElementById('bankNote');
+      var copyAmountBtn = document.getElementById('copyAmount');
+      var copyNoteBtn = document.getElementById('copyNote');
+      var copyOrderBtn = document.getElementById('copyOrderBtn');
+      var openZaloBtn = document.getElementById('openZaloBtn');
+      var slaNote = document.getElementById('slaNote');
+      var toast = document.getElementById('toast');
+      var modalSubject = document.getElementById('modalSubject');
+      var mainSubject = document.getElementById('mainSubject');
+      var current = null;
+      var toastTimer = null;
+
+      function money(n) { return vnd.format(n) + 'đ'; }
+      function depositOf(price) { return Math.round(price / 2); }
+
+      function buildTransferNote(code, phone, extra) {
+        var parts = ['COC', code];
+        var digits = String(phone || '').replace(/[^0-9]/g, '');
+        if (digits) parts.push(digits);
+        var cleanExtra = String(extra || '').replace(/\s+/g, ' ').replace(/[^\p{L}\p{N} ._-]/gu, '').trim().slice(0, 30);
+        if (cleanExtra) parts.push(cleanExtra);
+        return parts.join(' ').slice(0, 50);
+      }
+
+      function buildVietQrUrl(amount, addInfo) {
+        return VIETQR_BASE + '?amount=' + encodeURIComponent(String(amount)) + '&addInfo=' + encodeURIComponent(addInfo);
+      }
+
+      function buildOrderSummary() {
+        if (!current) return '';
+        var phone = String(phoneInput.value || '').replace(/[^0-9+ ]/g, '').trim();
+        return 'DON ' + current.code + ': ' + current.title +
+          ' | Coc 50%: ' + money(depositOf(current.price)) +
+          ' | SDT: ' + (phone || 'chua dien');
+      }
+
+      function render() {
+        if (!current) return;
+        var deposit = depositOf(current.price);
+        var remain = current.price - deposit;
+        var transferNote = buildTransferNote(current.code, phoneInput.value, noteInput.value);
+
+        sumTotal.textContent = money(current.price);
+        sumDeposit.textContent = money(deposit);
+        sumRemain.textContent = money(remain);
+        bankAmount.textContent = money(deposit);
+        bankNote.textContent = transferNote;
+        slaNote.textContent = transferNote;
+
+        var url = buildVietQrUrl(deposit, transferNote);
+        qrWrap.classList.remove('failed');
+        qrImg.src = url;
+        qrUrlText.textContent = url;
+
+        if (modalSubject) {
+          modalSubject.value = '[DON-CODE-MOI] ' + current.title + ' - ' + (String(phoneInput.value || '').trim() || 'chua co SDT');
+        }
+        if (openZaloBtn) {
+          openZaloBtn.href = ZALO_URL + '?text=' + encodeURIComponent(buildOrderSummary());
+        }
+      }
+
+      qrImg.addEventListener('error', function () { qrWrap.classList.add('failed'); });
+      qrImg.addEventListener('load', function () { qrWrap.classList.remove('failed'); });
+
+      function openModal(btn) {
+        current = {
+          kind: btn.getAttribute('data-kind'),
+          code: btn.getAttribute('data-code'),
+          title: btn.getAttribute('data-title'),
+          price: parseInt(btn.getAttribute('data-price'), 10),
+          unit: btn.getAttribute('data-unit') || ''
+        };
+        modalTitle.textContent = (current.kind === 'service' ? 'Đặt cọc làm gấp: ' : 'Đặt mua: ') + current.title;
+        modalSub.textContent = current.unit
+          ? 'Giá tham chiếu ' + current.unit + ' ' + money(current.price) + '. Cọc 50% theo giá tham chiếu; phần chênh lệch (nếu có) chốt trước khi cọc.'
+          : 'Quét VietQR hoặc chuyển khoản đúng số tiền cọc 50% dưới đây.';
+        overlay.classList.add('open');
+        overlay.setAttribute('aria-hidden', 'false');
+        document.body.style.overflow = 'hidden';
+        // Pre-select the package in the modal form
+        var goi = document.getElementById('f_goi');
+        if (goi) {
+          var prefix = current.code;
+          for (var i = 0; i < goi.options.length; i++) {
+            if (goi.options[i].value.indexOf(prefix + ' —') === 0) { goi.selectedIndex = i; break; }
+          }
+        }
+        render();
+        phoneInput.focus();
+      }
+
+      function closeModal() {
+        overlay.classList.remove('open');
+        overlay.setAttribute('aria-hidden', 'true');
+        document.body.style.overflow = '';
+        current = null;
+      }
+
+      Array.prototype.forEach.call(document.querySelectorAll('.card'), function (btn) {
+        btn.addEventListener('click', function () { openModal(btn); });
+      });
+
+      modalClose.addEventListener('click', closeModal);
+      overlay.addEventListener('click', function (e) { if (e.target === overlay) closeModal(); });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && overlay.classList.contains('open')) closeModal(); });
+
+      phoneInput.addEventListener('input', render);
+      noteInput.addEventListener('input', render);
+
+      function showToast(msg) {
+        toast.textContent = msg;
+        toast.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () { toast.classList.remove('show'); }, 2200);
+      }
+
+      function copyText(text, btn, label) {
+        function done() {
+          btn.classList.add('copied');
+          var prev = btn.textContent;
+          btn.textContent = 'Đã copy';
+          showToast(label + ' đã được copy');
+          setTimeout(function () { btn.classList.remove('copied'); btn.textContent = prev; }, 1500);
+        }
+        function fallback() {
+          var ta = document.createElement('textarea');
+          ta.value = text;
+          ta.setAttribute('readonly', '');
+          ta.style.position = 'fixed';
+          ta.style.top = '-1000px';
+          document.body.appendChild(ta);
+          ta.select();
+          try { document.execCommand('copy'); done(); } catch (err) { showToast('Không copy được, hãy chọn thủ công'); }
+          document.body.removeChild(ta);
+        }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(done).catch(fallback);
+        } else {
+          fallback();
+        }
+      }
+
+      Array.prototype.forEach.call(document.querySelectorAll('.copy[data-copy]'), function (btn) {
+        btn.addEventListener('click', function () {
+          copyText(btn.getAttribute('data-copy'), btn, 'Số tài khoản');
+        });
+      });
+
+      copyAmountBtn.addEventListener('click', function () {
+        if (!current) return;
+        copyText(String(depositOf(current.price)), copyAmountBtn, 'Số tiền cọc');
+      });
+
+      copyNoteBtn.addEventListener('click', function () {
+        if (!current) return;
+        copyText(buildTransferNote(current.code, phoneInput.value, noteInput.value), copyNoteBtn, 'Nội dung chuyển khoản');
+      });
+
+      if (copyOrderBtn) {
+        copyOrderBtn.addEventListener('click', function () {
+          if (!current) return;
+          copyText(buildOrderSummary(), copyOrderBtn, 'Tóm tắt đơn');
+          window.open(ZALO_URL + '?text=' + encodeURIComponent(buildOrderSummary()), '_blank', 'noopener');
+        });
+      }
+
+      // ---- Order / request forms (Web3Forms) ----
+      function setFormState(form, type, text) {
+        var msg = form.querySelector('.form-msg');
+        var ok = form.querySelector('.order-ok');
+        if (msg) { msg.className = 'form-msg' + (type ? ' ' + type : ''); msg.textContent = text || ''; }
+        if (ok) ok.classList.toggle('show', type === 'ok');
+      }
+
+      function submitOrderForm(form) {
+        var data = new FormData(form);
+        var bot = data.get('botcheck');
+        var trap = String(data.get('website') || '').trim();
+        if (bot || trap) { setFormState(form, 'err', 'Không gửi được. Vui lòng thử lại.'); return; }
+
+        var phone = String(data.get('so_dien_thoai') || '').trim();
+        var name = String(data.get('ho_ten') || '').trim();
+        var pkg = String(data.get('goi_dich_vu') || '').trim();
+        var desc = String(data.get('mo_ta_yeu_cau') || '').trim();
+        if (!name || !phone || !pkg || !desc) {
+          setFormState(form, 'err', 'Vui lòng điền đủ Họ tên, SĐT, Gói dịch vụ và Mô tả yêu cầu.');
+          return;
+        }
+
+        var subject = '[DON-CODE-MOI] ' + pkg + ' - ' + phone;
+        var subjInput = form.querySelector('input[name="subject"]');
+        if (subjInput) subjInput.value = subject;
+
+        var payload = {
+          access_key: WEB3FORMS_KEY,
+          from_name: 'KhoaPhan FastCash Store',
+          subject: subject,
+          ho_ten: name,
+          so_dien_thoai: phone,
+          goi_dich_vu: pkg,
+          mo_ta_yeu_cau: desc,
+          da_chuyen_coc: String(data.get('da_chuyen_coc') || ''),
+          page_url: typeof location !== 'undefined' ? location.href : ''
+        };
+
+        var submitBtn = form.querySelector('button[type="submit"]');
+        if (submitBtn) { submitBtn.disabled = true; submitBtn.textContent = 'Đang gửi yêu cầu...'; }
+        setFormState(form, '', 'Đang gửi...');
+
+        fetch(WEB3FORMS_URL, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+          body: JSON.stringify(payload)
+        }).then(function (res) {
+          return res.json().catch(function () { return {}; }).then(function (body) {
+            if (!res.ok || body.success !== true) {
+              throw new Error(body.message || ('HTTP ' + res.status));
+            }
+            return body;
+          });
+        }).then(function () {
+          setFormState(form, 'ok', '✅ Đã gửi thành công! Mình sẽ liên hệ bạn ngay.');
+          form.reset();
+          var s = form.querySelector('input[name="subject"]');
+          if (s) s.value = subject;
+          if (form.id === 'orderFormModal' && modalSubject) modalSubject.value = subject;
+          if (mainSubject) mainSubject.value = subject;
+        }).catch(function (err) {
+          setFormState(form, 'err', 'Gửi chưa được (' + (err && err.message ? err.message : 'mạng lỗi') + '). Hãy bấm Chat Zalo 0369 441 399 để gửi trực tiếp nhé.');
+        }).then(function () {
+          if (submitBtn) { submitBtn.disabled = false; submitBtn.textContent = '🚀 Gửi yêu cầu — nhận liên hệ trong 5 phút'; }
+        });
+      }
+
+      Array.prototype.forEach.call(document.querySelectorAll('.order-form'), function (form) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          submitOrderForm(form);
+        });
+        var phoneField = form.querySelector('input[name="so_dien_thoai"]');
+        var subjField = form.querySelector('input[name="subject"]');
+        if (phoneField && subjField) {
+          phoneField.addEventListener('input', function () {
+            var pkgSel = form.querySelector('select[name="goi_dich_vu"]');
+            var pkg = pkgSel && pkgSel.value ? pkgSel.value : 'Chưa chọn gói';
+            subjField.value = '[DON-CODE-MOI] ' + pkg + ' - ' + phoneField.value.trim();
+          });
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
