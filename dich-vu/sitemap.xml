@@ -2,13 +2,31 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://khoaphan8i.github.io/dich-vu/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://khoaphan8i.github.io/dich-vu/hire.html</loc>
     <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://khoaphan8i.github.io/dich-vu/phan-mem-quan-ly-phong-tro.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://khoaphan8i.github.io/dich-vu/tu-dong-hoa-excel-google-sheets-python.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://khoaphan8i.github.io/dich-vu/cuu-ho-do-an-cntt-fix-bug-lay-lien.html</loc>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
